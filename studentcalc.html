@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Score Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            padding: 40px;
+        }
+        .box {
+            width: 300px;
+            background: white;
+            padding: 20px;
+            margin: auto;
+            border-radius: 10px;
+            text-align: center;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: dodgerblue;
+             color: white;
+            margin-top: 8px;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f0f8ff;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h3>Student Score Calculator</h3>
+
+    <input type="number" id="m1" placeholder="Enter Mark 1">
+    <input type="number" id="m2" placeholder="Enter Mark 2">
+    <input type="number" id="m3" placeholder="Enter Mark 3">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="result"></div>
+</div>
+<script>
+    function calculate()
+{
+var a = Number(document.getElementById("m1").value);
+var b = Number(document.getElementById("m2").value);
+var c = Number(document.getElementById("m3").value);
+
+var total = a+b+c;
+var average = total/3;
+var percentage = (total/300)*100;
+
+document.getElementById("result").innerHTML=
+"Total marks =" +total+
+"<br>Average =" +average+
+"<br>Percentage =" +percentage+ "%";
+}
+</script>
+</body>
+</html>
